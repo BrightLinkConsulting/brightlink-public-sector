@@ -15,6 +15,7 @@ const links = [
   { href: '/public', label: 'Public Sector' },
   { href: '/private', label: 'For Experts' },
   { href: '/testimonials', label: 'Reviews' },
+  { href: '/aeo-services', label: 'AEO Services' },
 ]
 
 export default function Nav({ onOpenModal }: NavProps) {
