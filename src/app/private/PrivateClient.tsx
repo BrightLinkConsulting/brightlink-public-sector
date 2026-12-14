@@ -1,12 +1,12 @@
 'use client'
 
 import { useState } from 'react'
-import Image from 'next/image'
 import Script from 'next/script'
+import { byName } from '@/data/testimonials'
 import Nav from '@/components/layout/Nav'
 import Footer from '@/components/layout/Footer'
 import ContactModal from '@/components/ui/ContactModal'
-import { ArrowRight, BookOpen, Users, Megaphone, Server, CheckCircle2, Star } from 'lucide-react'
+import { ArrowRight, BookOpen, Users, Megaphone, Server, CheckCircle2 } from 'lucide-react'
 
 const pageSchema = {
   '@context': 'https://schema.org',
@@ -353,52 +353,20 @@ export default function PrivateClient() {
               <h2 className="font-display font-bold text-4xl text-[#04080B] mb-3">What clients say</h2>
             </div>
             <div className="grid md:grid-cols-3 gap-6 mb-10">
-              {[
-                {
-                  quote: "Mike Walker is one of the most brilliant people I've ever met. He sees around corners and helped me understand and love the business side of my business. Working with Mike is like having a business genius in your corner.",
-                  name: 'Kim OHara',
-                  role: 'Book Coach to Best Sellers',
-                  initials: 'KO',
-                  color: '#1E3A5F',
-                },
-                {
-                  quote: "Working with Mike was incredible. He gave me clarity and direction that completely shifted how I operate. If you get the chance to work with him, take it.",
-                  name: 'Marley Jaxx',
-                  role: 'CEO, Jaxx Productions',
-                  initials: 'MJ',
-                  color: '#FF5833',
-                },
-                {
-                  quote: "Mike is one of the rare consultants who actually understands both the strategy AND the execution. The frameworks he built for us are still running our growth today.",
-                  name: 'Aleric Heck',
-                  role: 'CEO, AdOutreach',
-                  initials: 'AH',
-                  color: '#B45309',
-                },
-              ].map(({ quote, name, role, initials, color }, i) => (
-                <div key={i} className="bg-[#F7F5F0] rounded-xl p-7 border border-gray-100">
-                  <div className="flex gap-0.5 mb-4">
-                    {[...Array(5)].map((_, j) => (
-                      <Star key={j} size={14} className="text-[#FF5833] fill-[#FF5833]" />
-                    ))}
-                  </div>
-                  <blockquote className="text-sm text-gray-700 leading-relaxed mb-5 italic">
-                    &ldquo;{quote}&rdquo;
-                  </blockquote>
-                  <div className="flex items-center gap-3">
-                    <div
-                      className="w-9 h-9 rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0"
-                      style={{ backgroundColor: color }}
-                    >
-                      {initials}
-                    </div>
-                    <div>
+              {['Marley Jaxx', 'Jackie Woodside', 'Aleric Heck'].map((n) => {
+                const { quote, name, role } = byName(n)
+                return (
+                  <figure key={name} className="bg-[#F7F5F0] border border-gray-200/70 border-t-[3px] border-t-[#1E3A5F] rounded-sm p-7 flex flex-col">
+                    <blockquote className="text-[15px] text-gray-800 leading-[1.7] flex-1 mb-6">
+                      &ldquo;{quote}&rdquo;
+                    </blockquote>
+                    <figcaption>
                       <p className="text-sm font-semibold text-[#04080B]">{name}</p>
-                      <p className="text-xs text-gray-400">{role}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
+                      <p className="text-xs text-gray-500 mt-0.5">{role}</p>
+                    </figcaption>
+                  </figure>
+                )
+              })}
             </div>
             <a href="/testimonials" className="text-sm font-semibold text-[#FF5833] hover:text-[#e84d2d] transition-colors inline-flex items-center gap-1.5">
               Read all client reviews
@@ -448,31 +416,23 @@ export default function PrivateClient() {
         {/* ── MIKE WALKER SECTION ──────────────────────────────────── */}
         <section className="bg-[#04080B] py-20 md:py-28 grain-overlay">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-start">
-              {/* Photo */}
-              <div className="relative rounded-xl overflow-hidden aspect-[3/4] border border-white/[0.06] order-2 md:order-1">
+            <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+              {/* Signature + client quote (swap in a photo here once the file is in /public/images) */}
+              <div className="order-2 md:order-1 rounded-xl border border-white/[0.08] bg-white/[0.03] p-8 md:p-12 flex flex-col justify-center">
+                <p className="font-serif text-7xl leading-none text-[#FF5833]/80 select-none mb-4">&ldquo;</p>
+                <blockquote
+                  className="font-display font-bold text-2xl md:text-3xl text-white leading-snug mb-6"
+                  style={{ textWrap: 'balance' } as React.CSSProperties}
+                >
+                  Mike Walker is a straight-up genius when it comes to business.
+                </blockquote>
+                <p className="text-white/50 text-sm mb-10">&mdash; Marley Jaxx, CEO &middot; Jaxx Productions</p>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://mikegwalker.com/assets/mike-stage-1280.webp"
-                  alt="Mike Walker, Founder of BrightLink Consulting"
-                  className="absolute inset-0 w-full h-full object-cover"
-                  style={{ objectPosition: '50% 12%' }}
+                  src="/images/mike-signature.png"
+                  alt="Mike Walker signature"
+                  className="h-12 w-auto self-start invert opacity-70"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#04080B]/90 via-transparent to-transparent" />
-                <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
-                  <div className="flex items-center gap-3 mb-4">
-                    <img
-                      src="https://mikegwalker.com/assets/signature-480.webp"
-                      alt="Mike Walker signature"
-                      className="h-8 opacity-60"
-                    />
-                  </div>
-                  <blockquote>
-                    <p className="text-white/65 text-sm italic leading-relaxed">
-                      &ldquo;Mike Walker is a straight-up genius when it comes to business.&rdquo;
-                    </p>
-                    <p className="text-white/35 text-xs mt-2">— Marley Jaxx, CEO · Jaxx Productions</p>
-                  </blockquote>
-                </div>
               </div>
               {/* Text */}
               <div className="order-1 md:order-2 pt-0 md:pt-4">
