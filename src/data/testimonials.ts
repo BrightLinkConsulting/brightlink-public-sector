@@ -12,6 +12,7 @@ export const testimonials: Testimonial[] = [
     quote:
       'When I started working with Mike, I told him that I wanted to change the world. Not only was he on board, but he took my vision and made it even bigger. As I watched him work, I noticed something peculiar: he had a unique ability to make the vision plain and systematize it around targets so that more people could buy into it.\n\nToday, all of our organizations, on some level, run on a system that Mike has built or helped create. There is no one in the world I trust more when it comes to creating repeatable, step-by-step containers to house BIG, world-changing projects. What Mike does so well is what very few people can do: creating systems to expand your capacity for vision while increasing your odds of success.',
     name: 'Taylor Welch',
+    role: 'CEO/Founder, Novos Network',
     featured: true,
   },
   {
