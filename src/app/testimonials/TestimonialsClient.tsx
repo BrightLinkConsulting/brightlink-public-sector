@@ -41,17 +41,31 @@ export default function TestimonialsClient() {
         <section className="py-16 md:py-24 bg-[#F7F5F0]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {testimonials.map(({ quote, name, role }) => (
+              {testimonials.map(({ quote, name, role, featured }) => (
                 <figure
                   key={name}
-                  className="bg-white border border-gray-200/70 border-t-[3px] border-t-[#1E3A5F] rounded-sm p-7 md:p-8 flex flex-col"
+                  className={`bg-white border border-gray-200/70 border-t-[3px] border-t-[#1E3A5F] rounded-sm p-7 md:p-8 flex flex-col ${
+                    featured ? 'md:col-span-2 lg:col-span-3 lg:p-12' : ''
+                  }`}
                 >
-                  <blockquote className="text-[15.5px] text-gray-800 leading-[1.75] flex-1 mb-7">
-                    &ldquo;{quote}&rdquo;
+                  <blockquote
+                    className={`flex-1 mb-7 space-y-4 ${
+                      featured
+                        ? 'text-[17px] md:text-lg text-gray-800 leading-[1.8] max-w-4xl'
+                        : 'text-[15.5px] text-gray-800 leading-[1.75]'
+                    }`}
+                  >
+                    {quote.split('\n\n').map((para, i, arr) => (
+                      <p key={i}>
+                        {i === 0 && '\u201C'}
+                        {para}
+                        {i === arr.length - 1 && '\u201D'}
+                      </p>
+                    ))}
                   </blockquote>
                   <figcaption>
                     <p className="font-semibold text-[#04080B] text-base">{name}</p>
-                    <p className="text-sm text-gray-500 mt-0.5">{role}</p>
+                    {role && <p className="text-sm text-gray-500 mt-0.5">{role}</p>}
                   </figcaption>
                 </figure>
               ))}
@@ -67,7 +81,7 @@ export default function TestimonialsClient() {
               className="font-display font-bold text-2xl md:text-[2.15rem] md:leading-[1.2] text-[#04080B] leading-tight mb-6 mx-auto"
               style={{ textWrap: 'balance' } as React.CSSProperties}
             >
-              Mike and the Wealthy Consultant team have completely transformed both my life and my business.
+              Mike has completely transformed both my life and my business.
             </blockquote>
             <p className="text-gray-400 text-sm">— {byName('Iggy Odighizuwa').name}, {byName('Iggy Odighizuwa').role}</p>
           </div>
