@@ -3,7 +3,6 @@
 import { useState, useRef } from 'react'
 import { motion, useInView, useScroll, useTransform } from 'framer-motion'
 import Link from 'next/link'
-import Image from 'next/image'
 import Nav from '@/components/layout/Nav'
 import Footer from '@/components/layout/Footer'
 import ContactModal from '@/components/ui/ContactModal'
@@ -265,12 +264,15 @@ export default function HomeClient() {
                 <div className="relative">
                   <div className="absolute -inset-px rounded-sm bg-gradient-to-br from-[#FF5833]/20 to-[#1E3A5F]/20" />
                   <div className="relative rounded-sm overflow-hidden aspect-[4/5] border border-white/[0.06]">
-                    <Image
-                      src="https://mikegwalker.com/assets/mike-boardroom-1280.webp"
-                      alt="Mike Walker"
-                      fill
-                      className="object-cover object-center"
-                    />
+                    {/* Swap in a photo here once the file is in /public/images */}
+                    <div className="absolute inset-0 flex items-center justify-center p-10">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src="/images/mike-signature.png"
+                        alt="Mike Walker signature"
+                        className="w-4/5 h-auto invert opacity-60"
+                      />
+                    </div>
                     {/* Overlay gradient */}
                     <div className="absolute inset-0 bg-gradient-to-t from-[#04080B]/90 via-[#04080B]/20 to-transparent" />
                     {/* Caption */}
