@@ -42,6 +42,8 @@ export async function POST(request: Request) {
       ? ['website-lead', 'public-sector-inbound']
       : source === 'private'
       ? ['website-lead', 'private-sector-inbound']
+      : source === 'aeo'
+      ? ['website-lead', 'aeo-inbound']
       : ['website-lead']
 
     // 1. Create contact in GHL
