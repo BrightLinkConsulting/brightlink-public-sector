@@ -70,9 +70,12 @@ export default function ContactModal({ isOpen, source, onClose }: ContactModalPr
 
   // Determine modal label based on source
   const isPublicSource = source === 'public'
-  const ctaLabel = isPublicSource ? 'Start a Conversation' : "Let's Talk"
+  const isAeoSource = source === 'aeo'
+  const ctaLabel = isPublicSource ? 'Start a Conversation' : isAeoSource ? 'Request Your AI Visibility Snapshot' : "Let's Talk"
   const subLabel = isPublicSource
     ? "Government contracts, training programs, and procurement—let's talk about your project."
+    : isAeoSource
+    ? 'See how AI responds to three representative questions your prospective customers might ask. Review the findings with our team.'
     : "Whether you're building something new or scaling what you have, we'd love to hear about it."
 
   if (!isOpen) return null
