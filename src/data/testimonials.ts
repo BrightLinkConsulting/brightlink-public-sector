@@ -3,10 +3,17 @@
 export interface Testimonial {
   quote: string
   name: string
-  role: string
+  role?: string
+  featured?: boolean
 }
 
 export const testimonials: Testimonial[] = [
+  {
+    quote:
+      'When I started working with Mike, I told him that I wanted to change the world. Not only was he on board, but he took my vision and made it even bigger. As I watched him work, I noticed something peculiar: he had a unique ability to make the vision plain and systematize it around targets so that more people could buy into it.\n\nToday, all of our organizations, on some level, run on a system that Mike has built or helped create. There is no one in the world I trust more when it comes to creating repeatable, step-by-step containers to house BIG, world-changing projects. What Mike does so well is what very few people can do: creating systems to expand your capacity for vision while increasing your odds of success.',
+    name: 'Taylor Welch',
+    featured: true,
+  },
   {
     quote:
       'When it came time to add automation to my business, I am so grateful I found Michael to walk me through all the nooks and crannies, as well as big picture of what that entails. On the first phone call with him, I knew I was in the hands of someone who had expertise, and in two short months, he has gone above and beyond to make sure I have what I need to excel and expand my business. I would highly recommend him to any business owner in my scenario; seeing business success but ready for the next level.',
@@ -33,7 +40,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      'Mike and the Wealthy Consultant team have completely transformed both my life and my business. Their expertise and support have streamlined my operations, increased efficiency, and unlocked new levels of growth I never thought possible. I can’t imagine what my business would be like without his guidance and expertise.',
+      'Mike has completely transformed both my life and my business. His expertise and support have streamlined my operations, increased efficiency, and unlocked new levels of growth I never thought possible. I can’t imagine what my business would be like without his guidance and expertise.',
     name: 'Iggy Odighizuwa',
     role: 'CEO, Charlie.ai',
   },
