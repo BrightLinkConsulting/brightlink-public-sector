@@ -39,6 +39,7 @@ export default function Footer() {
                 { href: '/public', label: 'Public Sector' },
                 { href: '/private', label: 'Subject Matter Experts' },
                 { href: '/testimonials', label: 'Reviews' },
+                { href: '/aeo-services', label: 'AEO Services' },
               ].map(({ href, label }) => (
                 <li key={href}>
                   <Link
