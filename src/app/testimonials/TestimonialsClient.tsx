@@ -67,9 +67,9 @@ export default function TestimonialsClient() {
               className="font-display font-bold text-2xl md:text-[2.15rem] md:leading-[1.2] text-[#04080B] leading-tight mb-6 mx-auto"
               style={{ textWrap: 'balance' } as React.CSSProperties}
             >
-              Mike Walker is a straight-up genius when it comes to business.
+              Mike and the Wealthy Consultant team have completely transformed both my life and my business.
             </blockquote>
-            <p className="text-gray-400 text-sm">— {byName('Marley Jaxx').name}, {byName('Marley Jaxx').role}</p>
+            <p className="text-gray-400 text-sm">— {byName('Iggy Odighizuwa').name}, {byName('Iggy Odighizuwa').role}</p>
           </div>
         </section>
 
