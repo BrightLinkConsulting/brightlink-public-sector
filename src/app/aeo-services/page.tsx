@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description:
     'Answer Engine Optimization (AEO) and SEO for established businesses. We help improve your chances of being discovered, understood and recommended by ChatGPT, Claude, Gemini and other AI platforms.',
   openGraph: {
+    images: [{ url: '/og-image-v2.png', width: 1200, height: 630, alt: 'BrightLink Consulting' }],
     title: 'AEO Services — AI Search Visibility | BrightLink Consulting',
     description:
       'When buyers ask AI who to hire, are you on the list? Request your AI Visibility Snapshot from BrightLink Consulting.',
