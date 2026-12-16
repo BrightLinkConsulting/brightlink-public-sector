@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description:
     'Read what clients say about working with Mike Walker and BrightLink Consulting — from business coaches and CEOs to founders building scalable digital platforms.',
   openGraph: {
+    images: [{ url: '/og-image-v2.png', width: 1200, height: 630, alt: 'BrightLink Consulting' }],
     title: 'Client Reviews | BrightLink Consulting',
     description:
       'What clients say about Mike Walker and BrightLink Consulting. Real testimonials from coaches, founders, and executives who have transformed their businesses.',
