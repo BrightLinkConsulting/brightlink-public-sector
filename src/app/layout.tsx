@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       'We design online learning environments, government training programs, and digital ecosystems that work. SAM.gov registered. CA SBE certified.',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image-v2.png',
         width: 1200,
         height: 630,
         alt: 'BrightLink Consulting',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: 'BrightLink Consulting',
     description:
       'Online learning environments and government training programs. SAM.gov registered. CA SBE certified.',
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
   },
   robots: {
     index: true,
