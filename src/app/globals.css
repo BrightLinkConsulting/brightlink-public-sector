@@ -106,3 +106,23 @@ body {
   pointer-events: none;
   border-radius: inherit;
 }
+
+/* Testimonial video player: range thumbs cannot be reached from Tailwind
+   utility classes, so the two vendor pseudo-elements live here. */
+.vt-seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ff5833;
+  border: 2px solid #fff;
+  cursor: pointer;
+}
+.vt-seek::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ff5833;
+  border: 2px solid #fff;
+  cursor: pointer;
+}
