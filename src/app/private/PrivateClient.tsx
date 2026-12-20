@@ -103,7 +103,7 @@ export default function PrivateClient() {
           {/* Video */}
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
             <div
-              id="vidalytics_embed_uXrkFzChcqK_vwVm"
+              id="vidalytics_embed_DnmayhOoPtrNtirH"
               style={{ width: '100%', position: 'relative', paddingTop: '56.25%' }}
             />
             <Script
@@ -118,7 +118,7 @@ export default function PrivateClient() {
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_uXrkFzChcqK_vwVm', 'https://fast.vidalytics.com/embeds/56hJ9E4N/uXrkFzChcqK_vwVm/');`,
+})(window, document, 'Vidalytics', 'vidalytics_embed_DnmayhOoPtrNtirH', 'https://fast.vidalytics.com/embeds/56hJ9E4N/DnmayhOoPtrNtirH/');`,
               }}
             />
           </div>
