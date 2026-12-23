@@ -21,7 +21,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm leading-relaxed text-white/60 max-w-xs">
-              We design online learning environments, government training programs, and digital ecosystems that work.
+              BrightLink Consulting, founded in 2015 by Mike Walker. Three divisions: public sector training, subject matter expert ecosystems, and AEO services for established businesses.
             </p>
             <div className="text-xs text-white/40 space-y-1 pt-2">
               <p>SAM.gov Registered</p>
@@ -39,7 +39,8 @@ export default function Footer() {
                 { href: '/public', label: 'Public Sector' },
                 { href: '/private', label: 'Subject Matter Experts' },
                 { href: '/testimonials', label: 'Reviews' },
-                { href: '/aeo-services', label: 'AEO Services' },
+                { href: 'https://aeo.brightlinkconsulting.com', label: 'AEO Services' },
+                { href: '/aeo-services', label: 'About AEO Services' },
               ].map(({ href, label }) => (
                 <li key={href}>
                   <Link
@@ -69,8 +70,8 @@ export default function Footer() {
                 mikegwalker.com →
               </a>
               <p className="text-xs text-white/40 pt-3 leading-relaxed">
-                NAICS: 611430 · 611710 · 541611<br />
-                PSC: U099 · R499 · B599
+                NAICS: 611430 · 611710 · 611699 · 611420<br />
+                PSC: U008 · U009 · U099
               </p>
             </div>
           </div>
