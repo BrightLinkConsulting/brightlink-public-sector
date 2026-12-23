@@ -11,4 +11,8 @@ const nextConfig = {
   },
 }
 
+nextConfig.rewrites = async () => [
+  { source: '/BrightLink-Capability-Statement.pdf', destination: '/api/capability-pdf' },
+]
+
 module.exports = nextConfig
