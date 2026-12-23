@@ -21,11 +21,11 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL('https://brightlinkconsulting.com'),
   title: {
-    default: 'BrightLink Consulting | Online Learning & Government Training',
+    default: 'BrightLink Consulting | Government Training, Expert Ecosystems & AEO Services',
     template: '%s | BrightLink Consulting',
   },
   description:
-    'BrightLink Consulting designs online learning environments, government training programs, and digital ecosystems for public sector organizations and subject matter experts. SAM.gov registered. CA SBE certified.',
+    'BrightLink Consulting operates three divisions: government training, subject matter expert ecosystems, and AEO services that help established businesses get found and recommended by AI search. SAM.gov registered. CA SBE certified.',
   keywords: [
     'online training for government agencies',
     'subject matter expert online course development',
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://brightlinkconsulting.com',
     siteName: 'BrightLink Consulting',
-    title: 'BrightLink Consulting | Online Learning & Government Training',
+    title: 'BrightLink Consulting | Government Training, Expert Ecosystems & AEO Services',
     description:
-      'We design online learning environments, government training programs, and digital ecosystems that work. SAM.gov registered. CA SBE certified.',
+      'Three divisions, one company: government training, subject matter expert ecosystems, and AEO services for AI search visibility. SAM.gov registered. CA SBE certified.',
     images: [
       {
         url: '/og-image-v2.png',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BrightLink Consulting',
     description:
-      'Online learning environments and government training programs. SAM.gov registered. CA SBE certified.',
+      'Government training, expert ecosystems, and AEO services. SAM.gov registered. CA SBE certified.',
     images: ['/og-image-v2.png'],
   },
   robots: {
@@ -70,6 +70,39 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+}
+
+const entitySchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://brightlinkconsulting.com/#organization',
+      name: 'BrightLink Consulting',
+      url: 'https://brightlinkconsulting.com',
+      logo: 'https://brightlinkconsulting.com/images/brightlink-logo-full.png',
+      foundingDate: '2015',
+      founder: { '@id': 'https://brightlinkconsulting.com/#mike-walker' },
+      description:
+        'BrightLink Consulting operates three divisions: public sector training, subject matter expert ecosystems, and AEO services for established businesses. SAM.gov registered, CAGE 1A8D6, UEI HPP7BBEYCQG5, CA SBE certified #2051043.',
+      sameAs: ['https://aeo.brightlinkconsulting.com'],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://brightlinkconsulting.com/#website',
+      url: 'https://brightlinkconsulting.com',
+      name: 'BrightLink Consulting',
+      publisher: { '@id': 'https://brightlinkconsulting.com/#organization' },
+    },
+    {
+      '@type': 'Person',
+      '@id': 'https://brightlinkconsulting.com/#mike-walker',
+      name: 'Mike Walker',
+      jobTitle: 'Founder & Principal',
+      worksFor: { '@id': 'https://brightlinkconsulting.com/#organization' },
+      sameAs: ['https://mikegwalker.com'],
+    },
+  ],
 }
 
 export default function RootLayout({
@@ -99,6 +132,10 @@ export default function RootLayout({
         )}
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(entitySchema) }}
+        />
         <a href="#main-content" className="skip-nav">
           Skip to main content
         </a>

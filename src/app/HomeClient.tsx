@@ -103,7 +103,7 @@ export default function HomeClient() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-xs font-semibold tracking-[0.25em] uppercase text-[#FF5833] mb-10"
             >
-              Online Learning &amp; Digital Infrastructure
+              Government · Experts · AEO Services
             </motion.p>
 
             {/* Animated headline — explicit 3-line layout */}
@@ -139,17 +139,17 @@ export default function HomeClient() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 1.0, ease: [0.22, 1, 0.36, 1] }}
-              className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-10"
+              className="flex flex-col xl:flex-row xl:items-center gap-6 xl:gap-10"
             >
               <div className="max-w-sm">
                 <p className="text-white/55 text-lg leading-relaxed">
-                  We build online training courses and learning management systems — then set up the platform, and train your team to run it.
+                  We build government training programs and expert ecosystems, and help established businesses get found and recommended by AI search.
                 </p>
                 <p className="text-white font-semibold text-lg mt-3 tracking-wide">
                   Design. Build. Hand Off.
                 </p>
               </div>
-              <div className="flex flex-col sm:flex-row gap-4 shrink-0">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-4 shrink-0">
                 <Link
                   href="/public"
                   className="inline-flex items-center gap-2 px-7 py-4 bg-[#1E3A5F] text-white text-sm font-semibold tracking-wide uppercase rounded-sm hover:bg-[#2a5080] transition-colors duration-200 min-h-[52px] group"
@@ -164,6 +164,13 @@ export default function HomeClient() {
                   Subject Matter Experts
                   <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
                 </Link>
+                <a
+                  href="https://aeo.brightlinkconsulting.com"
+                  className="inline-flex items-center gap-2 px-7 py-4 border border-white/40 text-white text-sm font-semibold tracking-wide uppercase rounded-sm hover:border-white transition-colors duration-200 min-h-[52px] group"
+                >
+                  AEO Services
+                  <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
+                </a>
               </div>
             </motion.div>
 
@@ -188,29 +195,29 @@ export default function HomeClient() {
           </motion.div>
         </section>
 
-        {/* ── TWO PATHS ────────────────────────────────────────────────── */}
+        {/* ── THREE PATHS ────────────────────────────────────────────────── */}
         <section className="bg-[#F7F5F0] py-24 md:py-32">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
             <Reveal className="mb-16">
               <div className="flex items-center gap-4 mb-5">
                 <div className="w-8 h-px bg-[#FF5833]" />
-                <span className="text-[11px] tracking-[0.25em] uppercase text-[#FF5833]">Two paths</span>
+                <span className="text-[11px] tracking-[0.25em] uppercase text-[#FF5833]">Three paths</span>
               </div>
               <h2 className="font-display font-black text-[clamp(2.2rem,5vw,4rem)] leading-[0.95] tracking-tight text-[#04080B]">
                 Where do you fit?
               </h2>
             </Reveal>
 
-            <div className="grid md:grid-cols-2 gap-5">
+            <div className="grid lg:grid-cols-3 gap-5">
               {/* Public sector card */}
               <Reveal delay={0.05}>
                 <Link href="/public" className="group block bg-[#04080B] rounded-sm overflow-hidden relative min-h-[420px] flex flex-col hover:scale-[1.01] transition-transform duration-300">
                   <div className="absolute top-0 left-0 w-full h-1 bg-[#1E3A5F]" />
-                  <div className="p-10 md:p-12 flex flex-col flex-1">
+                  <div className="p-8 lg:p-10 flex flex-col flex-1">
                     <span className="text-[11px] tracking-[0.25em] uppercase text-[#1E3A5F] font-semibold mb-6">
                       Track 01
                     </span>
-                    <h3 className="font-display font-black text-3xl md:text-4xl text-white leading-tight mb-5">
+                    <h3 className="font-display font-black text-3xl text-white leading-tight mb-5">
                       Government &amp;<br />Public Sector
                     </h3>
                     <p className="text-white/50 text-sm leading-relaxed mb-auto">
@@ -231,11 +238,11 @@ export default function HomeClient() {
               <Reveal delay={0.1}>
                 <Link href="/private" className="group block bg-white border border-gray-200 rounded-sm overflow-hidden relative min-h-[420px] flex flex-col hover:scale-[1.01] transition-transform duration-300">
                   <div className="absolute top-0 left-0 w-full h-1 bg-[#FF5833]" />
-                  <div className="p-10 md:p-12 flex flex-col flex-1">
+                  <div className="p-8 lg:p-10 flex flex-col flex-1">
                     <span className="text-[11px] tracking-[0.25em] uppercase text-[#FF5833] font-semibold mb-6">
                       Track 02
                     </span>
-                    <h3 className="font-display font-black text-3xl md:text-4xl text-[#04080B] leading-tight mb-5">
+                    <h3 className="font-display font-black text-3xl text-[#04080B] leading-tight mb-5">
                       Subject Matter<br />Experts
                     </h3>
                     <p className="text-[#04080B]/50 text-sm leading-relaxed mb-auto">
@@ -251,6 +258,31 @@ export default function HomeClient() {
                   </div>
                 </Link>
               </Reveal>
+
+              {/* AEO card */}
+              <Reveal delay={0.15}>
+                <a href="https://aeo.brightlinkconsulting.com" className="group block bg-[#04080B] rounded-sm overflow-hidden relative min-h-[420px] flex flex-col hover:scale-[1.01] transition-transform duration-300">
+                  <div className="absolute top-0 left-0 w-full h-1 bg-[#FF5833]" />
+                  <div className="p-8 lg:p-10 flex flex-col flex-1">
+                    <span className="text-[11px] tracking-[0.25em] uppercase text-[#FF5833] font-semibold mb-6">
+                      Track 03
+                    </span>
+                    <h3 className="font-display font-black text-3xl text-white leading-tight mb-5">
+                      AEO Services
+                    </h3>
+                    <p className="text-white/50 text-sm leading-relaxed mb-auto">
+                      When buyers ask AI who to hire, are you on the list? We help established businesses get discovered, understood, and recommended by AI search.
+                    </p>
+                    <div className="mt-10 flex items-center gap-3 text-[#FF5833] text-sm font-semibold tracking-wide uppercase group-hover:gap-5 transition-all duration-300">
+                      Explore AEO Services
+                      <ArrowUpRight size={16} />
+                    </div>
+                  </div>
+                  <div className="absolute bottom-0 right-0 text-[160px] font-black text-white/[0.03] leading-none select-none pointer-events-none pr-6 pb-2">
+                    03
+                  </div>
+                </a>
+              </Reveal>
             </div>
           </div>
         </section>
@@ -264,19 +296,19 @@ export default function HomeClient() {
                 <div className="relative">
                   <div className="absolute -inset-px rounded-sm bg-gradient-to-br from-[#FF5833]/20 to-[#1E3A5F]/20" />
                   <div className="relative rounded-sm overflow-hidden aspect-[4/5] border border-white/[0.06]">
-                    {/* Swap in a photo here once the file is in /public/images */}
-                    <div className="absolute inset-0 flex items-center justify-center p-10">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src="/images/mike-signature.png"
-                        alt="Mike Walker signature"
-                        className="w-4/5 h-auto invert opacity-60"
-                      />
-                    </div>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="/images/mike-walker-boardroom.webp"
+                      alt="Mike Walker, Founder and Principal of BrightLink Consulting, in a boardroom above the city"
+                      className="absolute inset-0 w-full h-full object-cover object-top"
+                      loading="lazy"
+                    />
                     {/* Overlay gradient */}
                     <div className="absolute inset-0 bg-gradient-to-t from-[#04080B]/90 via-[#04080B]/20 to-transparent" />
                     {/* Caption */}
                     <div className="absolute bottom-0 left-0 right-0 p-8">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/images/mike-signature.png" alt="" aria-hidden="true" className="h-10 w-auto invert opacity-80 mb-3" />
                       <p className="font-display font-black text-3xl text-white leading-tight mb-1">
                         Mike Walker
                       </p>
@@ -303,7 +335,7 @@ export default function HomeClient() {
                 </Reveal>
                 <Reveal delay={0.1}>
                   <p className="text-white/55 text-lg leading-relaxed mb-8">
-                    BrightLink was founded in 2015 by Mike Walker — investor, operator, author, and speaker — with a simple belief: organizations deserve a partner who can design, build, and hand off a fully operational learning environment. Not just set up a platform and disappear.
+                    BrightLink was founded in 2015 by Mike Walker — investor, operator, author, and speaker. BrightLink operates three divisions: public sector training, subject matter expert ecosystems, and AEO services for established businesses.
                   </p>
                 </Reveal>
                 <Reveal delay={0.15}>
