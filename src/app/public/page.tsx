@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PublicClient from './PublicClient'
 
 export const metadata: Metadata = {
-  title: 'Government Training & Online Learning Programs | BrightLink Consulting',
+  title: 'Government Training & Online Learning Programs',
   description:
     'BrightLink Consulting designs SCORM-compliant, Section 508 accessible online training programs for government agencies, SBDC networks, and federal contractors. SAM.gov registered. CAGE 1A8D6.',
   openGraph: {

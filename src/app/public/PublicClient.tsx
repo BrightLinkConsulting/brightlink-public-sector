@@ -12,11 +12,7 @@ const pageSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Government Training & Online Learning Programs',
-  provider: {
-    '@type': 'Organization',
-    name: 'BrightLink Consulting',
-    url: 'https://brightlinkconsulting.com',
-  },
+  provider: { '@id': 'https://brightlinkconsulting.com/#organization' },
   description:
     'BrightLink designs SCORM-compliant, Section 508 accessible online training programs and operational systems for government agencies, federal contractors, and mission-driven organizations. SAM.gov registered. CAGE 1A8D6.',
   areaServed: 'US',
