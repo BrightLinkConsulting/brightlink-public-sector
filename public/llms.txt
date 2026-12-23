@@ -1,39 +1,42 @@
 # BrightLink Consulting
 
 ## What is BrightLink Consulting?
-BrightLink Consulting is a consulting firm founded by Mike Walker that designs online learning environments, government training programs, and digital ecosystems for public sector organizations and subject matter experts.
+BrightLink Consulting is a consulting firm founded in 2015 by Mike Walker. It operates three divisions: public sector training, subject matter expert ecosystems, and AEO services for established businesses.
 
 ## Founder
-Mike Walker — 30+ years building systems, programs, and infrastructure across government, education, consulting, and digital products. Founder of Walker Surfboards (1996), BrightLink Consulting, and ClientBloom.ai.
+Mike Walker, Founder & Principal. Building businesses since 1996, including Walker Surfboards (1996). Founded BrightLink Consulting in 2015. Two-time Amazon bestselling author. Founder of ClientBloom.ai. More at https://mikegwalker.com
 
-## Two Core Services
+## Three Divisions
 
-### 1. Public Sector & Government (brightlinkconsulting.com/public)
+### 1. Public Sector & Government (https://brightlinkconsulting.com/public)
 BrightLink designs SCORM-compliant, Section 508 accessible online training programs and operational systems for:
-- Federal agencies (GSA, SBA, HHS, DoD sub-contractors)
+- Federal agencies and government contractors
 - State and local government
 - SBDC and WBC networks (SBA-funded)
-- Defense and government contractors
 - Federally-funded healthcare and workforce development programs
 
 **Credentials:** SAM.gov Registered | CAGE Code: 1A8D6 | UEI: HPP7BBEYCQG5 | CA SBE Certified #2051043
-**NAICS:** 611430, 611710, 541611, 611420, 611519
-**PSC:** U099, R499, B599
+**NAICS:** 611430, 611710, 611699, 611420
+**PSC:** U008, U009, U099
 
-### 2. Subject Matter Experts & Private Sector (brightlinkconsulting.com/private)
+### 2. Subject Matter Experts (https://brightlinkconsulting.com/private)
 BrightLink builds the digital infrastructure that turns subject matter expertise into scalable businesses:
 - Online courses and digital products (curriculum design, production, packaging)
 - Online communities (Circle, Skool, custom platforms)
 - Marketing ecosystems (email sequences, funnels, lead magnets, launch systems)
-- LMS and learning infrastructure (custom-built learning management systems)
+- LMS and learning infrastructure
 
 **Past client work:** S.A.F.E. (Sexual Assault Forensic Examiners), Protector Nation, Inland Empire SBDC Network, Bravo! Media Academy, Emergence
 
+### 3. AEO Services (https://aeo.brightlinkconsulting.com)
+Answer Engine Optimization (AEO) and SEO for established businesses, professional service firms, high-value local businesses, and subject matter experts. BrightLink helps businesses be discovered, understood, and recommended when buyers ask AI platforms like ChatGPT, Claude, and Gemini who to hire. Services include AI visibility research, competitive prompt testing, website and content optimization, citation alignment, authority signal development, and monthly visibility reporting. Overview page: https://brightlinkconsulting.com/aeo-services
+
 ## Site Pages
-- / — Homepage: introduces BrightLink and routes visitors to public or private sector pages
+- / — Homepage: introduces BrightLink and its three divisions
 - /public — Public sector and government training services
 - /private — Subject matter expert digital business services
+- /aeo-services — AEO services overview, linking to https://aeo.brightlinkconsulting.com
 - /testimonials — Client testimonials
 
 ## Contact
-brightlinkconsulting.com | Founded and operated by Mike Walker
+https://brightlinkconsulting.com | Founded and operated by Mike Walker | https://mikegwalker.com
