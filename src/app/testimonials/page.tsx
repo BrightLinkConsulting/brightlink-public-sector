@@ -3,7 +3,7 @@ import TestimonialsClient from './TestimonialsClient'
 import { testimonials } from '@/data/testimonials'
 
 export const metadata: Metadata = {
-  title: 'Client Reviews | BrightLink Consulting',
+  title: 'Client Reviews',
   description:
     'Read what clients say about working with Mike Walker and BrightLink Consulting — from business coaches and CEOs to founders building scalable digital platforms.',
   openGraph: {
@@ -22,28 +22,12 @@ const reviewSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'BrightLink Consulting Client Reviews',
-  itemListElement: testimonials.map((t, i) => ({
+  itemListElement: testimonials.map((t) => ({
     '@type': 'Review',
-    position: i + 1,
     author: { '@type': 'Person', name: t.name, jobTitle: t.role },
     reviewBody: t.quote,
-    reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-    itemReviewed: { '@type': 'Organization', name: 'BrightLink Consulting' },
+    itemReviewed: { '@id': 'https://brightlinkconsulting.com/#organization' },
   })),
-}
-
-const aggregateRatingSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'BrightLink Consulting',
-  url: 'https://brightlinkconsulting.com',
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '5',
-    reviewCount: String(testimonials.length),
-    bestRating: '5',
-    worstRating: '1',
-  },
 }
 
 export default function TestimonialsPage() {
@@ -52,10 +36,6 @@ export default function TestimonialsPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aggregateRatingSchema) }}
       />
       <TestimonialsClient />
     </>
