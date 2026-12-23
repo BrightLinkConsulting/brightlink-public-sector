@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PrivateClient from './PrivateClient'
 
 export const metadata: Metadata = {
-  title: 'For Subject Matter Experts | BrightLink Consulting',
+  title: 'For Subject Matter Experts',
   description:
     'BrightLink helps subject matter experts turn their likes and follows into dollars and cents — building online courses, communities, and marketing ecosystems that monetize your intellectual property at scale.',
   openGraph: {

@@ -12,11 +12,7 @@ const pageSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Online Course Development & Digital Business Infrastructure for Subject Matter Experts',
-  provider: {
-    '@type': 'Organization',
-    name: 'BrightLink Consulting',
-    url: 'https://brightlinkconsulting.com',
-  },
+  provider: { '@id': 'https://brightlinkconsulting.com/#organization' },
   description:
     'BrightLink builds online learning environments, marketing ecosystems, and digital platforms that turn subject matter experts into scalable businesses. Online courses, communities, LMS, and marketing systems.',
   serviceType: 'Online Learning Development & Digital Business Infrastructure',
@@ -371,6 +367,21 @@ export default function PrivateClient() {
             <a href="/testimonials" className="text-sm font-semibold text-[#FF5833] hover:text-[#e84d2d] transition-colors inline-flex items-center gap-1.5">
               Read all client reviews
               <ArrowRight size={15} />
+            </a>
+          </div>
+        </section>
+
+        {/* ── AEO CROSS-LINK ───────────────────────────────────────── */}
+        <section className="py-16 md:py-20 bg-[#04080B]">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 className="font-display font-bold text-3xl md:text-4xl text-white mb-4" style={{ textWrap: 'balance' } as React.CSSProperties}>
+              Experts also need to be found by AI.
+            </h2>
+            <p className="text-white/60 leading-relaxed mb-8">
+              BrightLink AEO services help established experts and businesses get discovered, understood, and recommended when buyers ask AI who to hire.
+            </p>
+            <a href="https://aeo.brightlinkconsulting.com" className="inline-flex items-center gap-2 text-[#FF5833] font-semibold uppercase tracking-wide text-sm hover:gap-3 transition-all">
+              Explore AEO Services <ArrowRight size={15} />
             </a>
           </div>
         </section>
