@@ -84,9 +84,9 @@ export default function AeoClient() {
                 We help established businesses improve their chances of being discovered, understood and recommended by ChatGPT, Claude, Gemini and the other AI platforms their prospective customers are using to make buying decisions.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <button onClick={openModal} className={primaryBtn}>
+                <a href="https://aeo.brightlinkconsulting.com" className={primaryBtn}>
                   Request your AI visibility snapshot <ArrowRight size={16} />
-                </button>
+                </a>
                 <a
                   href="#how-it-works"
                   className="inline-flex items-center justify-center px-7 py-4 border border-white/30 text-white font-semibold text-sm uppercase tracking-wide rounded-sm hover:border-white transition-colors min-h-[52px]"
@@ -179,9 +179,9 @@ export default function AeoClient() {
                     <Icon size={30} className="text-[#FF5833] mb-6" strokeWidth={1.5} />
                     <h3 className={`font-display font-bold text-2xl mb-3 ${dark ? 'text-white' : 'text-[#04080B]'}`}>{title}</h3>
                     <p className={`text-sm leading-relaxed flex-1 mb-6 ${dark ? 'text-white/65' : 'text-gray-600'}`}>{body}</p>
-                    <button onClick={openModal} className="self-start inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF5833] hover:gap-3 transition-all">
+                    <a href="https://aeo.brightlinkconsulting.com" className="self-start inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#FF5833] hover:gap-3 transition-all">
                       {cta} <ArrowRight size={14} />
-                    </button>
+                    </a>
                   </div>
                 )
               })}
@@ -296,11 +296,13 @@ export default function AeoClient() {
         {/* ── ABOUT ────────────────────────────────────────────────── */}
         <section className="bg-[#04080B] text-white py-20 md:py-28 border-t border-white/[0.06]">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid md:grid-cols-2 gap-12 md:gap-20 items-center">
-            <div className="rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#FF5833]/10 to-transparent aspect-[4/3] md:aspect-[4/5] relative flex items-center justify-center p-10 order-2 md:order-1">
-              {/* Swap in an approved founder photo here once the file is in /public/images */}
+            <div className="rounded-xl border border-white/[0.08] aspect-[4/3] md:aspect-[4/5] relative overflow-hidden order-2 md:order-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/mike-signature.png" alt="Mike Walker signature" className="w-3/4 h-auto invert opacity-60" />
+              <img src="/images/mike-walker-boardroom.webp" alt="Mike Walker, Founder and Principal of BrightLink Consulting, in a boardroom above the city" className="absolute inset-0 w-full h-full object-cover object-top" loading="lazy" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#04080B]/90 via-[#04080B]/20 to-transparent" />
               <div className="absolute bottom-0 left-0 p-7">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/images/mike-signature.png" alt="" aria-hidden="true" className="h-9 w-auto invert opacity-80 mb-2" />
                 <p className="font-display font-bold text-2xl">Mike Walker</p>
                 <p className="text-[#FF5833] text-xs font-semibold uppercase tracking-widest mt-1">Founder &amp; Principal</p>
               </div>
@@ -311,7 +313,7 @@ export default function AeoClient() {
                 Built by people who understand positioning, growth and trust.
               </h2>
               <p className="text-white/65 text-lg leading-relaxed mb-8" style={pretty}>
-                BrightLink helps established businesses strengthen how they’re represented across both search engines and AI platforms, so the right customers can find, understand and confidently choose you.
+                AEO is a division of BrightLink Consulting, founded in 2015 by Mike Walker. BrightLink helps established businesses strengthen how they’re represented across both search engines and AI platforms, so the right customers can find, understand and confidently choose you.
               </p>
               <ul className="space-y-3">
                 {[
@@ -329,6 +331,26 @@ export default function AeoClient() {
           </div>
         </section>
 
+
+        {/* ── FAQ ──────────────────────────────────────────────────── */}
+        <section className="bg-[#F7F5F0] py-20 md:py-28">
+          <div className="max-w-3xl mx-auto px-5 sm:px-8 lg:px-10">
+            <h2 className="font-display font-bold text-3xl md:text-5xl text-[#04080B] mb-10">Frequently asked questions</h2>
+            <div className="space-y-6">
+              {[
+                { q: 'What is AEO?', a: 'AEO is Answer Engine Optimization. It helps your business be discovered, understood, and recommended when buyers ask AI platforms like ChatGPT, Claude, and Gemini who to hire.' },
+                { q: 'Who is AEO for?', a: 'Established businesses, professional service firms, high-value local businesses, and subject matter experts whose buyers research and compare options before they call.' },
+                { q: 'What does the AI visibility snapshot show?', a: 'How AI responds to representative questions your prospective customers might ask, and which companies it recommends instead of you.' },
+              ].map(({ q, a }) => (
+                <div key={q} className="border-b border-gray-300/70 pb-6">
+                  <h3 className="font-semibold text-[#04080B] text-base mb-2">{q}</h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">{a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── FINAL CTA ────────────────────────────────────────────── */}
         <section className="bg-[#FF5833] text-white py-16 md:py-20">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 flex flex-col md:flex-row md:items-center justify-between gap-8">
@@ -336,19 +358,11 @@ export default function AeoClient() {
               Ready to see how your business is showing up in AI search?
             </h2>
             <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row sm:items-center gap-5">
-              <button
-                onClick={openModal}
+              <a
+                href="https://aeo.brightlinkconsulting.com"
                 className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#04080B] text-white font-semibold text-sm uppercase tracking-wide rounded-sm hover:bg-black transition-colors min-h-[52px]"
               >
                 Request your snapshot <ArrowRight size={16} />
-              </button>
-              <a
-                href="https://mikegwalker.com/call-with-mike"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-white underline underline-offset-4 decoration-white/60 hover:decoration-white font-medium"
-              >
-                Or schedule a strategy call
               </a>
             </div>
           </div>
